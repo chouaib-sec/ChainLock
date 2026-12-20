@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Optional tools for preparing public screenshots",
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}
