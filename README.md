@@ -1,3 +1,5 @@
+![ChainLock — Digital evidence. Traceable custody.](docs/chainlock-banner.svg)
+
 # ChainLock
 
 **Evidence you can trust.**
